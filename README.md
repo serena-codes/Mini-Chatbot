@@ -18,7 +18,7 @@ Ein kleiner textbasierter Chatbot in Python, der mit dem Benutzer interagiert, d
 
 ## Starten
 ```
-python mini_chatbot.py
+python Chatbot.py
 ```
 ## Beispielausgabe
 Soll ich dir einen Witz erzählen? (ja/j/nein/n)
@@ -40,5 +40,6 @@ Dann bis zum nächsten Gespräch – ich warte hier auf dich mit frischen Witzen
 Erstellt von Serena – mit viel Lernfreude 😄
 
 ## 📄 Lizenz
+
 
 Dieses Projekt kann frei verwendet und angepasst werden – für Lernzwecke und Spaß.
